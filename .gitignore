@@ -1,0 +1,12 @@
+# Configurazione e segreti: non pubblicare mai
+.env
+*.env
+*.key
+*.pem
+*.pfx
+*.crt
+certs/
+logs/
+*.log
+.venv/
+__pycache__/
